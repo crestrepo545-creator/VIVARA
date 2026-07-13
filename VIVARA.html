@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto VIVARA | Análisis del Bienestar Integral en Colombia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        vivaraEarth: '#bc8b5c',
+                        vivaraEarthHover: '#a67649',
+                        vivaraBlue: '#a0c3eb',
+                        vivaraBg: '#161515',
+                        vivaraCard: '#1f1e1e',
+                        stone: {
+                            550: '#6b6560',
+                            850: '#211e1c'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-vivaraBg text-stone-200 font-sans antialiased selection:bg-vivaraEarth/30 selection:text-white">
+
+    <nav class="sticky top-4 z-50 max-w-7xl mx-auto px-6 py-4 flex justify-between items-center bg-[#1a1919]/95 backdrop-blur-md rounded-2xl shadow-xl border border-stone-850 mx-4 md:mx-auto">
+        <div class="flex items-center gap-3">
+            <svg class="h-9 w-auto" viewBox="0 0 140 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M45 25C30 25 25 35 25 45C25 53 28 56 27 59C26 62 29 63 31 63C33 63 34 66 36 67C38 68 40 73 45 75C50 77 53 74 55 77C57 80 58 84 62 82C66 80 67 71 67 65C67 45 60 25 45 25Z" fill="#bc8b5c"/>
+                <path d="M75 30C90 30 95 40 95 50C95 58 92 61 93 64C94 67 91 68 89 68C87 68 86 71 84 72C82 73 80 78 75 80C70 82 67 79 65 82C63 85 62 89 58 87C54 85 53 76 53 70C53 50 60 30 75 30Z" fill="#a0c3eb"/>
+                <path d="M60 35V45C51 45 50 37 45 37V40C50 40 52 53 60 53V65H63V53C71 53 73 40 78 40V37C73 37 72 45 63 45V35H60Z" fill="#232121"/>
+            </svg>
+            <div class="flex flex-col">
+                <span class="text-xl font-black tracking-wider text-vivaraEarth leading-none">VIVARA</span>
+                <span class="text-[9px] uppercase tracking-widest text-stone-500 mt-0.5">Reporte de Investigación</span>
+            </div>
+        </div>
+        <div class="hidden md:flex gap-8 text-[11px] uppercase tracking-wider text-stone-400 font-bold">
+            <a href="#introduccion" class="hover:text-vivaraEarth transition-colors">Introducción</a>
+            <a href="#diagnostico" class="hover:text-vivaraEarth transition-colors">Diagnóstico</a>
+            <a href="#pilares" class="hover:text-vivaraEarth transition-colors">Marco Conceptual</a>
+            <a href="#pestel" class="hover:text-vivaraEarth transition-colors">Análisis de Entorno</a>
+            <a href="#proyeccion" class="hover:text-vivaraEarth transition-colors">Proyección a Futuro</a>
+            <a href="#metodologia" class="hover:text-vivaraEarth transition-colors">Fuentes y Metodología</a>
+        </div>
+    </nav>
+
+    <header id="introduccion" class="max-w-5xl mx-auto px-6 pt-20 pb-16 text-center">
+        <span class="inline-flex items-center gap-2 bg-stone-900 text-vivaraBlue text-xs font-bold px-4 py-2 rounded-full uppercase tracking-widest border border-stone-800">
+            <span class="w-1.5 h-1.5 rounded-full bg-vivaraBlue"></span>
+            PROYECTO DE INVESTIGACIÓN ACADÉMICA
+        </span>
+        <h1 class="text-3xl md:text-5xl font-black tracking-tight mt-8 text-white leading-tight">
+            Análisis del Bienestar Integral <br class="hidden md:block"> de los Adultos Jóvenes en Colombia
+        </h1>
+        <p class="mt-6 text-base text-stone-400 max-w-3xl mx-auto leading-relaxed">
+            Este recurso presenta una evaluación del deterioro de la salud mental, física y nutricional en entornos urbanos colombianos. Analiza cómo la fragmentación de estos servicios y las jornadas de alta carga académica y laboral impactan negativamente la sostenibilidad de hábitos saludables.
+        </p>
+        <div class="mt-8 flex justify-center gap-4">
+            <div class="h-[1px] w-20 bg-stone-800 my-auto"></div>
+            <span class="text-xs text-stone-550 font-semibold uppercase tracking-widest">Enfoque Clínico y Social</span>
+            <div class="h-[1px] w-20 bg-stone-800 my-auto"></div>
+        </div>
+    </header>
+
+    <section id="diagnostico" class="py-20 bg-stone-900/40 border-y border-stone-850">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="max-w-3xl mb-12">
+                <span class="text-vivaraEarth text-xs font-bold uppercase tracking-widest">01. El Problema Estructural</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-2">Deterioro de la Salud Integral por Fragmentación</h2>
+                <p class="text-stone-400 mt-3 text-sm leading-relaxed">
+                    Detrás de los intentos fallidos por mantener hábitos de vida estables, existe un patrón recurrente: la desarticulación en el cuidado del cuerpo, la nutrición y la mente, percibidos culturalmente como servicios aislados a los que solo se acude ante una crisis de salud.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 bg-vivaraCard rounded-2xl border border-stone-800 shadow-md">
+                    <div class="flex justify-between items-start">
+                        <span class="text-xs font-bold text-stone-500 uppercase tracking-wide">Salud Mental Nacional</span>
+                        <i data-lucide="brain" class="w-5 h-5 text-vivaraBlue"></i>
+                    </div>
+                    <span class="text-4xl font-black text-white mt-4 block">75.4%</span>
+                    <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+                        De los colombianos entre 18 y 24 años presenta problemas asociados a la salud mental, según la Encuesta Nacional de Salud Mental (Minsalud, 2025).
+                    </p>
+                </div>
+
+                <div class="p-6 bg-vivaraCard rounded-2xl border border-stone-800 shadow-md">
+                    <div class="flex justify-between items-start">
+                        <span class="text-xs font-bold text-stone-500 uppercase tracking-wide">Actividad Física OMS</span>
+                        <i data-lucide="activity" class="w-5 h-5 text-vivaraEarth"></i>
+                    </div>
+                    <span class="text-4xl font-black text-white mt-4 block">48.3%</span>
+                    <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+                        De la población adulta en Colombia no cumple con las recomendaciones mínimas de actividad física semanal (OMS: 150-300 minutos).
+                    </p>
+                </div>
+
+                <div class="p-6 bg-vivaraCard rounded-2xl border border-stone-800 shadow-md">
+                    <div class="flex justify-between items-start">
+                        <span class="text-xs font-bold text-stone-500 uppercase tracking-wide">Muestra VIVARA (n=46)</span>
+                        <i data-lucide="bar-chart-3" class="w-5 h-5 text-vivaraBlue"></i>
+                    </div>
+                    <span class="text-4xl font-black text-white mt-4 block">54.4%</span>
+                    <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+                        De los jóvenes universitarios y trabajadores encuestados experimentaron síntomas agudos de estrés o ansiedad laboral en el último mes.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-10 p-6 bg-stone-900 rounded-2xl border border-stone-850 flex flex-col md:flex-row gap-6 items-center">
+                <div class="w-12 h-12 rounded-full bg-vivaraEarth/10 flex items-center justify-center text-vivaraEarth shrink-0">
+                    <i data-lucide="clock" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">La ventana crítica de las 2:00 PM a las 6:00 PM</h4>
+                    <p class="text-xs text-stone-400 mt-1 leading-relaxed">
+                        El análisis cualitativo del equipo identificó un bajón de energía sistemático en este lapso de tiempo debido a las extensas jornadas híbridas (de más de 8 horas). Este evento es el principal catalizador para la cancelación de actividades físicas, desórdenes en alimentación y postergación de atención clínica.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pilares" class="py-24 bg-vivaraBg">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-vivaraBlue text-xs font-bold uppercase tracking-widest">02. El Sistema de Intervención</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-2">La Necesidad de un Enfoque Clínico Integrado</h2>
+                <p class="text-stone-400 mt-3 text-sm">Por qué el bienestar humano debe comprenderse y abordarse como un ecosistema único interconectado.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-vivaraCard border border-stone-850">
+                    <div class="w-10 h-10 bg-stone-900 text-vivaraEarth rounded-lg flex items-center justify-center mb-6">
+                        <i data-lucide="dumbbell" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Sustrato Fisiológico</h3>
+                    <p class="text-stone-400 mt-3 text-xs leading-relaxed">La actividad muscular actúa como liberador endócrino de mioquinas, fundamentales para regular el metabolismo general y mitigar los biomarcadores de estrés fisiológico e inflamatorio crónico.</p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-vivaraCard border border-stone-850">
+                    <div class="w-10 h-10 bg-stone-900 text-vivaraBlue rounded-lg flex items-center justify-center mb-6">
+                        <i data-lucide="egg-fried" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Eje Intestino-Cerebro</h3>
+                    <p class="text-stone-400 mt-3 text-xs leading-relaxed">La microbiota intestinal sintetiza neurotransmisores esenciales como la serotonina. El desorden en hábitos alimenticios altera este eje, repercutiendo directamente en estados de ánimo y fatiga mental.</p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-vivaraCard border border-stone-850">
+                    <div class="w-10 h-10 bg-stone-900 text-vivaraEarth rounded-lg flex items-center justify-center mb-6">
+                        <i data-lucide="heart" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Regulación Psicológica</h3>
+                    <p class="text-stone-400 mt-3 text-xs leading-relaxed">La intervención psicoterapéutica oportuna brinda estrategias de autorregulación, reduciendo el estigma y ayudando a procesar de forma saludable las demandas laborales y académicas sin caer en hábitos perjudiciales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pestel" class="py-20 bg-stone-900/50 border-t border-stone-850">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="max-w-3xl mb-12">
+                <span class="text-vivaraEarth text-xs font-bold uppercase tracking-widest">03. Análisis de Entorno (PESTEL)</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-2">Factores Ambientales e Institucionales</h2>
+                <p class="text-stone-400 mt-3 text-sm leading-relaxed">
+                    Evaluación sistemática de los factores externos en Colombia que facilitan u obstaculizan la resolución e integración del bienestar en la salud pública.
+                </p>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-stone-850 bg-vivaraCard shadow-lg">
+                <table class="w-full text-left text-xs border-collapse">
+                    <thead>
+                        <tr class="bg-stone-900 text-stone-300 border-b border-stone-850">
+                            <th class="p-5 font-bold uppercase tracking-wider w-[25%]">Dimensión</th>
+                            <th class="p-5 font-bold uppercase tracking-wider w-[37.5%] text-emerald-500/95">Factores Catalizadores (Favorece)</th>
+                            <th class="p-5 font-bold uppercase tracking-wider w-[37.5%] text-rose-500/95">Factores Limitantes (Dificulta)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-stone-850/60 text-stone-400">
+                        <tr>
+                            <td class="p-5 font-bold text-white bg-stone-900/20">POLÍTICO</td>
+                            <td class="p-5 leading-relaxed">Garantía de visibilidad pública del problema mediante encuestas nacionales estructuradas (ENSM, ENAF) provistas por entes ministeriales.</td>
+                            <td class="p-5 leading-relaxed">Inexistencia de un marco regulatorio específico y de licencias técnicas para el desarrollo y operación de soluciones de salud digital móvil en el país.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-bold text-white bg-stone-900/20">ECONÓMICO</td>
+                            <td class="p-5 leading-relaxed">Sólida expansión del mercado fitness (~USD 400M anuales) e incremento sostenido en la oferta y graduación de profesionales en psicología.</td>
+                            <td class="p-5 leading-relaxed">Disposición de pago sumamente restrictiva: el 60.9% de los encuestados reporta una capacidad de gasto menor a $20.000 COP mensuales.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-bold text-white bg-stone-900/20">SOCIAL</td>
+                            <td class="p-5 leading-relaxed">Progresiva normalización y deconstrucción del tabú alrededor de la salud mental; alta intención de adopción de hábitos saludables.</td>
+                            <td class="p-5 leading-relaxed">Barreras culturales arraigadas como el estigma remanente a la psicoterapia y la conceptualización de cuerpo, mente y dieta como entes separados.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-bold text-white bg-stone-900/20">TECNOLÓGICO</td>
+                            <td class="p-5 leading-relaxed">Alta penetración tecnológica móvil en Colombia: un 43.5% prefiere herramientas digitales para estructurar su bienestar.</td>
+                            <td class="p-5 leading-relaxed">Elevada saturación del mercado con aplicaciones carentes de personalización, lo que incrementa las tasas tempranas de deserción o abandono.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-bold text-white bg-stone-900/20">LEGAL</td>
+                            <td class="p-5 leading-relaxed">Marcos legales consolidados (Ley de Protección de Datos Personales o Ley Habeas Data) para la gestión segura de información confidencial.</td>
+                            <td class="p-5 leading-relaxed">Ausencia de estándares institucionales claros que certifiquen y auditen la calidad técnica del contenido de salud que ofrecen plataformas no tradicionales.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyeccion" class="py-20 bg-stone-900/40 border-y border-stone-850">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="max-w-3xl mb-12">
+                <span class="text-vivaraBlue text-xs font-bold uppercase tracking-widest">04. Mirada Prospectiva</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-2">Proyección del Entorno a 5 y 10 Años</h2>
+                <p class="text-stone-400 mt-3 text-sm leading-relaxed">
+                    Con base en la trayectoria actual de cada factor PESTEL, el equipo de investigación proyecta cómo podría evolucionar el entorno hacia 2031 y 2036. Esta sección constituye una estimación prospectiva propia del equipo VIVARA, no una cifra oficial, y busca orientar decisiones de diseño e inversión a mediano y largo plazo.
+                </p>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-stone-850 bg-vivaraCard shadow-lg">
+                <table class="w-full text-left text-xs border-collapse">
+                    <thead>
+                        <tr class="bg-stone-900 text-stone-300 border-b border-stone-850">
+                            <th class="p-5 font-bold uppercase tracking-wider w-[25%]">Dimensión</th>
+                            <th class="p-5 font-bold uppercase tracking-wider w-[37.5%] text-vivaraBlue">Horizonte a 5 años (2031)</th>
+                            <th class="p-5 font-bold uppercase tracking-wider w-[37.5%] text-vivaraEarth">Horizonte a 10 años (2036)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-stone-850/60 text-stone-400">
+                        <tr>
+                            <td class="p-5 font-bold text-white bg-stone-900/20">POLÍTICO</td>
+                            <td class="p-5 leading-relaxed">Primeras normas específicas para plataformas de salud digital, apoyadas en encuestas nacionales cada vez más detalladas sobre bienestar integral.</td>
+                            <td class="p-5 leading-relaxed">Posible política pública que articule oficialmente salud mental, nutrición y actividad física bajo un mismo marco institucional.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-bold text-white bg-stone-900/20">ECONÓMICO</td>
+                            <td class="p-5 leading-relaxed">Aparición de modelos freemium y bienestar como beneficio corporativo, que atenúan la baja disposición de pago actual.</td>
+                            <td class="p-5 leading-relaxed">Mayor diversificación de vías de financiación (EPS, seguros complementarios, empleadores) que amplían el acceso a segmentos de ingresos medios y bajos.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-bold text-white bg-stone-900/20">SOCIAL</td>
+                            <td class="p-5 leading-relaxed">Aceleración de la desestigmatización de la salud mental entre generaciones jóvenes, con mayor búsqueda de ayuda temprana.</td>
+                            <td class="p-5 leading-relaxed">Normalización cultural del cuidado integrado cuerpo-mente-nutrición como parte de la rutina cotidiana, similar al chequeo médico anual.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-bold text-white bg-stone-900/20">TECNOLÓGICO</td>
+                            <td class="p-5 leading-relaxed">Consolidación de wearables e IA conversacional para acompañamiento personalizado, con depuración del mercado saturado hacia apps de mayor retención.</td>
+                            <td class="p-5 leading-relaxed">Integración de datos biométricos, nutricionales y de estado de ánimo en plataformas únicas, potencialmente conectadas al sistema de salud.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-bold text-white bg-stone-900/20">LEGAL</td>
+                            <td class="p-5 leading-relaxed">Ajustes a la normativa de datos personales para cubrir de forma específica los datos de salud recolectados por apps no clínicas.</td>
+                            <td class="p-5 leading-relaxed">Posible creación de un sello o marco de certificación de calidad para plataformas de bienestar digital, similar al de la telemedicina.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-10 p-6 bg-stone-900 rounded-2xl border border-stone-850 flex flex-col md:flex-row gap-6 items-center">
+                <div class="w-12 h-12 rounded-full bg-vivaraBlue/10 flex items-center justify-center text-vivaraBlue shrink-0">
+                    <i data-lucide="trending-up" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Lectura general de la proyección</h4>
+                    <p class="text-xs text-stone-400 mt-1 leading-relaxed">
+                        En conjunto, las cinco dimensiones apuntan hacia una misma dirección: la fragmentación diagnosticada en la sección 01 tendería a reducirse gradualmente, en la medida en que la regulación, el mercado y la cultura empiecen a tratar el bienestar como un ecosistema integrado en lugar de servicios aislados.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="metodologia" class="py-20 bg-vivaraBg">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <span class="text-vivaraEarth text-xs font-bold uppercase tracking-widest">05. Sustento Investigativo</span>
+                    <h2 class="text-2xl font-extrabold text-white mt-2">Transparencia Metodológica</h2>
+                    <p class="text-stone-400 mt-3 text-sm leading-relaxed">
+                        Este reporte de investigación se estructuró a partir de un riguroso levantamiento de datos mixto (cualitativo y cuantitativo) realizado durante el desarrollo académico del Proyecto VIVARA en 2026.
+                    </p>
+                    
+                    <div class="mt-6 space-y-4">
+                        <div class="flex gap-4 items-start">
+                            <span class="w-8 h-8 rounded-lg bg-stone-900 flex items-center justify-center font-bold text-xs text-vivaraBlue shrink-0">I</span>
+                            <div>
+                                <h4 class="text-xs font-bold text-white uppercase tracking-wider">Investigación Secundaria (Mínimo 10 Fuentes)</h4>
+                                <p class="text-[11px] text-stone-550 mt-1">Análisis profundo de publicaciones oficiales de entidades estatales como el Minsalud, MinDeporte, DANE, la OMS e informes de la industria fitness en Colombia.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <span class="w-8 h-8 rounded-lg bg-stone-900 flex items-center justify-center font-bold text-xs text-vivaraEarth shrink-0">II</span>
+                            <div>
+                                <h4 class="text-xs font-bold text-white uppercase tracking-wider">Análisis Cualitativo (10 Entrevistas Semiestructuradas)</h4>
+                                <p class="text-[11px] text-stone-550 mt-1">Entrevistas exhaustivas con perfiles afectados para determinar patrones circadianos de cansancio, conductas alimentarias y estresores principales.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <span class="w-8 h-8 rounded-lg bg-stone-900 flex items-center justify-center font-bold text-xs text-vivaraBlue shrink-0">III</span>
+                            <div>
+                                <h4 class="text-xs font-bold text-white uppercase tracking-wider">Validación Cuantitativa (n=46)</h4>
+                                <p class="text-[11px] text-stone-550 mt-1">Encuestas estructuradas aplicadas a adultos jóvenes residentes en el área metropolitana del Valle de Aburrá, Colombia.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-vivaraCard p-8 rounded-2xl border border-stone-850 shadow-md">
+                    <span class="text-stone-500 text-[10px] font-bold uppercase tracking-widest block mb-4">Referencias Bibliográficas Seleccionadas</span>
+                    <ul class="space-y-4 text-[11px] text-stone-400 leading-relaxed max-h-[350px] overflow-y-auto pr-2">
+                        <li class="border-b border-stone-850/40 pb-2">
+                            <strong>Ministerio de Salud y Protección Social. (2025).</strong> <em>Encuesta Nacional de Salud Mental (ENSM)</em>. Bogotá, Colombia.
+                        </li>
+                        <li class="border-b border-stone-850/40 pb-2">
+                            <strong>Organización Mundial de la Salud. (2022).</strong> <em>WHO guidelines on physical activity and sedentary behaviour</em>. Ginebra.
+                        </li>
+                        <li class="border-b border-stone-850/40 pb-2">
+                            <strong>Colegio Colombiano de Psicólogos (Rojano et al., 2024).</strong> <em>Del profesional de psicología en el área de la salud en Colombia</em>.
+                        </li>
+                        <li class="border-b border-stone-850/40 pb-2">
+                            <strong>Sectorial. (2025).</strong> <em>La industria fitness en Colombia y Latinoamérica</em>. Bogotá, Colombia.
+                        </li>
+                        <li class="border-b border-stone-850/40 pb-2">
+                            <strong>Ministerio del Deporte. (2025).</strong> <em>Encuesta Nacional de Actividad Física y Comportamientos Sedentarios</em>.
+                        </li>
+                        <li>
+                            <strong>Equipo de Investigación VIVARA. (2026).</strong> <em>Encuesta de Validación de Hábitos y Concepto de Bienestar (n = 46)</em>. [Instrumento propio].
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-stone-900 bg-[#121111]">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6 text-xs text-stone-600">
+            <div class="flex items-center gap-2">
+                <span class="font-bold text-stone-500">PROYECTO VIVARA</span>
+                <span class="text-stone-700">|</span>
+                <span>Análisis de Entorno y Problema v3</span>
+            </div>
+            <div class="text-center md:text-right">
+                <p>&copy; 2026 VIVARA. Connect with your well-being. Desarrollado con fines analíticos y de investigación académica.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
